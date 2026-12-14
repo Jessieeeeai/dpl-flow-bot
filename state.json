@@ -7,7 +7,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -19,7 +19,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795788000,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -31,7 +31,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -51,7 +51,7 @@
           "notional": 10000.0
         },
         "cooldown_until": 1796295600,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       },
       "ETH": {
         "position": {
@@ -64,7 +64,7 @@
           "notional": 10000.0
         },
         "cooldown_until": 1793934000,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -76,12 +76,12 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795809600,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       },
       "ETH": {
         "position": null,
         "cooldown_until": 1793934000,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -93,7 +93,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -113,7 +113,7 @@
           "notional": 2138.18
         },
         "cooldown_until": 1796295600,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       },
       "ETH": {
         "position": {
@@ -126,7 +126,7 @@
           "notional": 1102.79
         },
         "cooldown_until": 1793934000,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
@@ -138,7 +138,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1797148800
+        "last_bar": 1797202800
       }
     }
   },
