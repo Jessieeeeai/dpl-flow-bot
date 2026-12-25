@@ -7,7 +7,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1797660000,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -19,7 +19,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1797660000,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -31,7 +31,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -51,12 +51,12 @@
           "notional": 10000.0
         },
         "cooldown_until": 1797570000,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       },
       "ETH": {
         "position": null,
         "cooldown_until": 1797307200,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -76,12 +76,12 @@
           "notional": 10000.0
         },
         "cooldown_until": 1795809600,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       },
       "ETH": {
         "position": null,
         "cooldown_until": 1793934000,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -93,7 +93,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1797660000,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -113,12 +113,12 @@
           "notional": 2788.84
         },
         "cooldown_until": 1797570000,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       },
       "ETH": {
         "position": null,
         "cooldown_until": 1797307200,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
@@ -130,7 +130,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1798153200
+        "last_bar": 1798178400
       }
     }
   },
