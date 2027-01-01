@@ -7,7 +7,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1797660000,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
@@ -19,7 +19,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1797660000,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
@@ -31,57 +31,41 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
   "S20": {
-    "equity": 9232.43,
+    "equity": 9338.43,
     "n": 35,
     "eliminated": false,
     "books": {
       "BTC": {
         "position": null,
         "cooldown_until": 1798754400,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       },
       "ETH": {
-        "position": {
-          "no": 35,
-          "direction": "LONG",
-          "t_entry": 1798732800,
-          "entry": 1586.75,
-          "stop": 1574.056,
-          "tp": 1605.791,
-          "notional": 10000.0
-        },
+        "position": null,
         "cooldown_until": 1797307200,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
   "S21": {
-    "equity": 10571.09,
+    "equity": 10677.09,
     "n": 20,
     "eliminated": false,
     "books": {
       "BTC": {
         "position": null,
         "cooldown_until": 1798754400,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       },
       "ETH": {
-        "position": {
-          "no": 20,
-          "direction": "LONG",
-          "t_entry": 1798732800,
-          "entry": 1586.75,
-          "stop": 1574.056,
-          "tp": 1605.791,
-          "notional": 10000.0
-        },
+        "position": null,
         "cooldown_until": 1793934000,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
@@ -93,32 +77,24 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1797660000,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
   "C20": {
-    "equity": 10122.58,
+    "equity": 10178.45,
     "n": 35,
     "eliminated": false,
     "books": {
       "BTC": {
         "position": null,
         "cooldown_until": 1798754400,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       },
       "ETH": {
-        "position": {
-          "no": 35,
-          "direction": "LONG",
-          "t_entry": 1798732800,
-          "entry": 1586.75,
-          "stop": 1574.056,
-          "tp": 1605.791,
-          "notional": 5271.15
-        },
+        "position": null,
         "cooldown_until": 1797307200,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
@@ -130,7 +106,7 @@
       "BTC": {
         "position": null,
         "cooldown_until": 1795460400,
-        "last_bar": 1798743600
+        "last_bar": 1798761600
       }
     }
   },
